@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.obj
+*.bin
+books.txt
+cars.bin
+__pycache__/
